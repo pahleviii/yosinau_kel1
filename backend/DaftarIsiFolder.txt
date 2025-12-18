@@ -1,0 +1,150 @@
+Folder PATH listing
+Volume serial number is 36C8-A04A
+C:.
+¦   .editorconfig
+¦   .env.example
+¦   .gitattributes
+¦   .gitignore
+¦   artisan
+¦   composer.json
+¦   composer.lock
+¦   DaftarIsiFolder.txt
+¦   package.json
+¦   phpunit.xml
+¦   README.md
+¦   vite.config.js
+¦   
++---app
+¦   +---Http
+¦   ¦   +---Controllers
+¦   ¦       ¦   Controller.php
+¦   ¦       ¦   KuisController.php
+¦   ¦       ¦   LaporanController.php
+¦   ¦       ¦   MateriController.php
+¦   ¦       ¦   PeringkatController.php
+¦   ¦       ¦   TugasController.php
+¦   ¦       ¦   
+¦   ¦       +---Api
+¦   ¦               AuthController.php
+¦   ¦               CourseController.php
+¦   ¦               LeaderboardController.php
+¦   ¦               UserController.php
+¦   ¦               
+¦   +---Models
+¦   ¦       Course.php
+¦   ¦       Kuis.php
+¦   ¦       Laporan.php
+¦   ¦       Leaderboard.php
+¦   ¦       Materi.php
+¦   ¦       Peringkat.php
+¦   ¦       Tugas.php
+¦   ¦       User.php
+¦   ¦       
+¦   +---Providers
+¦           AppServiceProvider.php
+¦           
++---bootstrap
+¦   ¦   app.php
+¦   ¦   providers.php
+¦   ¦   
+¦   +---cache
+¦           .gitignore
+¦           
++---config
+¦       app.php
+¦       auth.php
+¦       cache.php
+¦       database.php
+¦       filesystems.php
+¦       jwt.php
+¦       logging.php
+¦       mail.php
+¦       queue.php
+¦       sanctum.php
+¦       services.php
+¦       session.php
+¦       
++---database
+¦   ¦   .gitignore
+¦   ¦   
+¦   +---factories
+¦   ¦       UserFactory.php
+¦   ¦       
+¦   +---migrations
+¦   ¦       0001_01_01_000000_create_users_table.php
+¦   ¦       0001_01_01_000001_create_cache_table.php
+¦   ¦       0001_01_01_000002_create_jobs_table.php
+¦   ¦       2025_09_13_070532_create_personal_access_tokens_table.php
+¦   ¦       2025_09_13_140159_create_courses_table.php
+¦   ¦       2025_09_13_141137_create_leaderboards_table.php
+¦   ¦       2025_12_10_091039_create_materi_table.php
+¦   ¦       2025_12_10_091758_create_kuis_table.php
+¦   ¦       2025_12_10_092559_create_tugas_table.php
+¦   ¦       2025_12_10_093328_create_peringkat_table.php
+¦   ¦       2025_12_10_093840_create_laporan_table.php
+¦   ¦       
+¦   +---seeders
+¦           DatabaseSeeder.php
+¦           
++---public
+¦       .htaccess
+¦       favicon.ico
+¦       index.php
+¦       robots.txt
+¦       
++---resources
+¦   +---css
+¦   ¦       app.css
+¦   ¦       
+¦   +---js
+¦   ¦       app.js
+¦   ¦       bootstrap.js
+¦   ¦       
+¦   +---views
+¦           welcome.blade.php
+¦           
++---routes
+¦       api.php
+¦       console.php
+¦       web.php
+¦       
++---storage
+¦   +---app
+¦   ¦   ¦   .gitignore
+¦   ¦   ¦   
+¦   ¦   +---private
+¦   ¦   ¦       .gitignore
+¦   ¦   ¦       
+¦   ¦   +---public
+¦   ¦           .gitignore
+¦   ¦           
+¦   +---framework
+¦   ¦   ¦   .gitignore
+¦   ¦   ¦   
+¦   ¦   +---cache
+¦   ¦   ¦   ¦   .gitignore
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---data
+¦   ¦   ¦           .gitignore
+¦   ¦   ¦           
+¦   ¦   +---sessions
+¦   ¦   ¦       .gitignore
+¦   ¦   ¦       
+¦   ¦   +---testing
+¦   ¦   ¦       .gitignore
+¦   ¦   ¦       
+¦   ¦   +---views
+¦   ¦           .gitignore
+¦   ¦           
+¦   +---logs
+¦           .gitignore
+¦           
++---tests
+    ¦   TestCase.php
+    ¦   
+    +---Feature
+    ¦       ExampleTest.php
+    ¦       
+    +---Unit
+            ExampleTest.php
+            

@@ -1,0 +1,448 @@
+.upload-tugas-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.upload-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.upload-header h1 {
+  font-size: 36px;
+  margin: 0 0 12px;
+  color: #1a1a1a;
+}
+
+.upload-header p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+.upload-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+/* Upload Section */
+.upload-section {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.upload-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #374151;
+  font-size: 15px;
+}
+
+.form-group select,
+.form-group textarea {
+  padding: 14px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* File Upload Area */
+.file-upload-area {
+  border: 3px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 48px 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.file-upload-area.drag-active {
+  border-color: #667eea;
+  background: #ede9fe;
+}
+
+.upload-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.file-upload-area h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #1a1a1a;
+}
+
+.file-upload-area p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.btn-browse {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 16px 0 8px;
+}
+
+.btn-browse:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.upload-hint {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 8px;
+}
+
+/* Selected Files */
+.selected-files {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.selected-files h4 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: #1a1a1a;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 2px solid #e5e7eb;
+}
+
+.file-icon {
+  font-size: 32px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.upload-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 3px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.upload-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.btn-remove-file {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 8px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-remove-file:hover:not(:disabled) {
+  opacity: 1;
+}
+
+.btn-remove-file:disabled {
+  cursor: not-allowed;
+  opacity: 0.3;
+}
+
+/* Submit Button */
+.btn-submit-tugas {
+  padding: 16px 32px;
+  border: none;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.btn-submit-tugas:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.btn-submit-tugas:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Sidebar */
+.upload-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.info-card h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  color: #1a1a1a;
+}
+
+/* Assignment List */
+.assignment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assignment-item {
+  padding: 14px;
+  background: #f9fafb;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.assignment-item.urgent {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+}
+
+.assignment-item:hover {
+  background: #f3f4f6;
+  transform: translateX(4px);
+}
+
+.assignment-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.assignment-deadline {
+  font-size: 13px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.days-left {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.days-left.urgent {
+  color: #ef4444;
+}
+
+/* Submission History */
+.submission-history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.submission-item {
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.submission-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.submission-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 13px;
+  flex: 1;
+}
+
+.submission-status {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-dinilai {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-sedang-dinilai {
+  background: #fed7aa;
+  color: #92400e;
+}
+
+.submission-details {
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.submission-score {
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.submission-score strong {
+  color: #10b981;
+  font-size: 14px;
+}
+
+.btn-view-all {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  background: white;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #667eea;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-view-all:hover {
+  background: #f8f9fa;
+  border-color: #667eea;
+}
+
+/* Tips Card */
+.tips-card ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.tips-card li {
+  position: relative;
+  padding: 8px 0 8px 24px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.tips-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .upload-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-tugas-page {
+    padding: 12px;
+  }
+
+  .upload-section {
+    padding: 20px;
+  }
+
+  .file-upload-area {
+    padding: 32px 16px;
+  }
+
+  .upload-icon {
+    font-size: 48px;
+  }
+
+  .file-upload-area h3 {
+    font-size: 18px;
+  }
+}

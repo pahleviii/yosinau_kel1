@@ -1,0 +1,582 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary: #2563eb;
+  --primary-soft: #e3f0ff;
+  --accent: #ffb020;
+  --bg-page: #f5f7fb;
+  --bg-card: #ffffff;
+  --bg-section-alt: #f9fafb;
+  --bg-quiz: #ffe9c7;
+  --text-main: #0f172a;
+  --text-muted: #6b7280;
+  --border-subtle: #e5e7eb;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --shadow-soft: 0 20px 55px rgba(15, 23, 42, 0.14);
+}
+
+.materials-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: var(--text-main);
+}
+
+.mp-container {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* HEADER */
+.materials-header {
+  padding: 1.6rem 0 1.3rem;
+  background: #f9fafb;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.materials-header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.8rem;
+}
+
+.materials-title-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.materials-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.materials-title-badge {
+  margin-left: 0.4rem;
+  font-size: 1.1rem;
+}
+
+.materials-subtitle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+.materials-progress {
+  width: 210px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 0.2rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #34d399, #22c55e);
+}
+
+/* Filters */
+.materials-filter-row {
+  margin-top: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.filter-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #f8fafc;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  padding: 0.6rem 1rem;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.06);
+}
+
+.filter-search-icon {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.filter-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.85rem;
+}
+
+.filter-selects {
+  display: flex;
+  gap: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.78rem;
+}
+
+.filter-label {
+  color: var(--text-muted);
+}
+
+.filter-group select {
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
+  background: #ffffff;
+}
+
+/* MAIN */
+.materials-main {
+  padding: 2rem 0 3rem;
+}
+
+/* Grid */
+.materials-grid-section {
+  margin-bottom: 2rem;
+}
+
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.materials-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1rem 0.9rem;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.materials-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.materials-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.45rem;
+}
+
+.materials-icon-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #eef2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.materials-status-pill {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.status-done {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status-pending {
+  background: #e5e7eb;
+  color: #6b7280;
+}
+
+.materials-unit {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  margin-bottom: 0.22rem;
+}
+
+.materials-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.materials-card-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+}
+
+.materials-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.85rem;
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.level-mudah {
+  color: #16a34a;
+}
+
+.level-sedang {
+  color: #f59e0b;
+}
+
+.level-sulit {
+  color: #ef4444;
+}
+
+.materials-card-cta {
+  border-radius: 999px;
+  border: none;
+  padding: 0.55rem 0.9rem;
+  background: var(--primary);
+  color: #f9fafb;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto;
+  width: 100%;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.materials-card-cta:hover {
+  background: #1d4ed8;
+}
+
+/* Weekly task */
+.materials-weekly-section {
+  background: #e5edff;
+  padding: 2rem 0;
+  margin-bottom: 2.2rem;
+}
+
+.weekly-card {
+  background: #1e293b;
+  color: #e5e7eb;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.4rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.weekly-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.weekly-icon {
+  margin-left: 0.3rem;
+}
+
+.weekly-subtitle {
+  font-size: 0.84rem;
+  margin-bottom: 0.9rem;
+}
+
+.weekly-list {
+  padding-left: 1.1rem;
+  font-size: 0.82rem;
+  margin-bottom: 1.1rem;
+  line-height: 1.5;
+}
+
+.weekly-upload-btn {
+  border-radius: 999px;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.weekly-upload-btn:hover {
+  background: #0ea5e9;
+}
+
+/* Quiz section */
+.materials-quiz-section {
+  background: #fff7ea;
+  padding: 2.2rem 0 2.8rem;
+}
+
+.quiz-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 1.5rem 1.4rem 1.6rem;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.quiz-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.quiz-subtitle {
+  font-size: 0.86rem;
+  color: #4b5563;
+  margin-bottom: 0.9rem;
+}
+
+.quiz-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.1rem;
+  font-size: 0.84rem;
+  color: #111827;
+  text-align: left;
+}
+
+.quiz-points li {
+  margin-bottom: 0.3rem;
+}
+
+.quiz-start-btn {
+  border-radius: 999px;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  background: #111827;
+  color: #f9fafb;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quiz-start-btn:hover {
+  background: #1f2937;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .materials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .materials-header-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .materials-filter-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-selects {
+    justify-content: flex-start;
+  }
+
+  .materials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   TAMBAHAN UNTUK PAGINATION
+   ======================================== */
+
+/* Pagination Container */
+.pagination-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.pagination-info {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination-btn {
+  padding: 10px 16px;
+  border: 1px solid var(--border-subtle);
+  background: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-main);
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-pages {
+  display: flex;
+  gap: 6px;
+}
+
+.pagination-page {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--border-subtle);
+  background: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-main);
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.pagination-page:hover:not(:disabled):not(.dots) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.pagination-page.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.pagination-page.dots {
+  border: none;
+  background: transparent;
+  cursor: default;
+  color: var(--text-muted);
+}
+
+.pagination-page.dots:hover {
+  background: transparent;
+  border: none;
+}
+
+/* Empty State Override untuk Materials Page */
+.materials-grid-section .empty-state-container {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 60px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Responsive untuk Pagination */
+@media (max-width: 768px) {
+  .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .pagination-btn {
+    padding: 8px 12px;
+    font-size: 0.75rem;
+  }
+
+  .pagination-page {
+    min-width: 36px;
+    height: 36px;
+    font-size: 0.75rem;
+  }
+
+  .pagination-pages {
+    gap: 4px;
+  }
+}
+
+/* ✅ TAMBAH: Progress bar di card */
+.card-progress {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.card-progress-bar {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.card-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.card-progress-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+/* Status pill colors */
+.materials-status-pill.status-progress {
+  background: #fef3c7;
+  color: #92400e;
+}

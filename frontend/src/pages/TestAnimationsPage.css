@@ -1,0 +1,145 @@
+/* Test Page */
+.test-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 40px 20px;
+}
+
+.test-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.test-title {
+  font-size: 36px;
+  font-weight: 900;
+  text-align: center;
+  margin: 0 0 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.test-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 48px;
+}
+
+/* Test Section */
+.test-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px;
+}
+
+.section-desc {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 24px;
+}
+
+/* Buttons */
+.test-btn {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.test-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.test-btn.primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.test-btn.success {
+  background: #10b981;
+  color: #fff;
+}
+
+.test-btn.warning {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.test-btn.info {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.test-btn.danger {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* Streak Demo */
+.streak-demo {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Reward Buttons */
+.reward-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Code Example */
+.code-example {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.code-example pre {
+  margin: 0;
+  color: #e5e7eb;
+  font-size: 13px;
+  line-height: 1.6;
+  font-family: "Courier New", monospace;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .test-page {
+    padding: 24px 16px;
+  }
+
+  .test-section {
+    padding: 24px 20px;
+  }
+
+  .reward-buttons {
+    flex-direction: column;
+  }
+
+  .test-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
